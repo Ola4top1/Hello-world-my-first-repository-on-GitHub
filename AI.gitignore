@@ -1,0 +1,33 @@
+### AI ###
+
+# Agentic CLI config files/directories
+.aider*
+.ai*
+.claude*
+.cline*
+.cursor*
+.gemini*
+.instructions.md
+.llm*
+.opencode*
+.pi*
+.windsurf*
+copilot*
+
+# Generated docs/context
+AGENTS*.md
+CLAUDE*.md
+JULES*.md
+SKILL*.md
+SYSTEM*.md
+*.mdc
+data/
+tmp/
+tmp/*
+*.log
+*.tmp
+*.cache
+
+# Chat/session history
+*.chat
+*.session
